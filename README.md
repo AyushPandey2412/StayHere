@@ -2,6 +2,8 @@
 
 This repository has a Next.js TypeScript client and a Fastify CLI TypeScript API. It follows the CRM layout: Fastify routes call feature controllers, controllers call services, and services use Sequelize raw SQL. The client uses pages, views, TanStack Query hooks, API services, and Axios.
 
+For frontend styling reference, see [STYLING_GUIDE.md](STYLING_GUIDE.md).
+
 ## Local setup
 
 Requires Node.js, npm, and PostgreSQL. Redis is optional during the first stage.
