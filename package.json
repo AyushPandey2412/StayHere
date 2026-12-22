@@ -1,0 +1,14 @@
+{
+  "name": "stays-workspace",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently -k -n API,WEB -c cyan,magenta \"npm run dev --prefix backend\" \"npm run dev --prefix frontend\"",
+    "db:setup": "npm run db:setup --prefix backend",
+    "db:practice": "node backend/scripts/setup-practice-db.cjs",
+    "build": "npm run build:ts --prefix backend && npm run build --prefix frontend",
+    "test": "npm test --prefix backend && npm run lint --prefix frontend"
+  },
+  "devDependencies": {
+    "concurrently": "^10.0.1"
+  }
+}
