@@ -4,6 +4,8 @@ This repository has a Next.js TypeScript client and a Fastify CLI TypeScript API
 
 For frontend styling reference, see [STYLING_GUIDE.md](STYLING_GUIDE.md).
 
+For the database schema and a CRUD implementation handoff, see [DATABASE_AND_CRUD_HANDOFF.md](DATABASE_AND_CRUD_HANDOFF.md).
+
 ## Local setup
 
 Requires Node.js, npm, and PostgreSQL. Redis is optional during the first stage.
